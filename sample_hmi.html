@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Fairino Europe</title>
+  <meta charset="UTF-8">
+  <meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+  <meta name="viewport" content="initial-scale=1.0, user-scalable=no">
+  <link rel="stylesheet" href="ws_styles.css">
+</head>
+<body>
+
+<div class="header">
+  <div><a href="https://fairino.support" target="_blank">Fairino Europe</a></div>
+  <div data-i18n="Sample hmi"></div>
+  <div>
+    <img class="page_icon" id="page_icon_home" src="./icon_home.png">
+    <img class="page_icon" id="page_icon_setup" src="./icon_setup.png">
+</div>
+</div>
+
+<!-- page home -->
+<div class="page" id="home">
+
+<div class="content">
+  <div class="ws_label" data-i18n="label"></div>
+  <label class="ws_switch"><input type="checkbox"><span class="ws_slider"></span></label>
+  <button class="ws_button" id="button_R0" data-i18n="button"></button>
+  <input type="number" class="ws_number" id="number_D1" value="0">
+  <div class="ws_value" id="value_D0">0</div>
+  <input type="text" class="ws_text" placeholder="name">
+</div>
+
+</div>
+
+<!-- page setup -->
+<div class="page" id="setup">
+
+<div class="content">
+  <div class="ws_label" data-i18n="setup"></div>
+</div>
+
+</div>
+
+<div class="footer">
+  <div style="margin-left: auto;" data-i18n="version"></div>
+</div>
+
+<script src="modbus_json.js"></script>
+<script src="lang_en.js"></script>
+<script src="ws_script.js"></script>
+<script src="web_script.js"></script>
+
+</body>
+</html> 
